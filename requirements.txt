@@ -21,7 +21,7 @@ Markdown==2.6.11
 matplotlib==2.2.2
 numpy==1.14.2
 pandas==0.22.0
-protobuf==3.6.0
+protobuf==5.29.6
 PyAudio==0.2.11
 pydub==0.20.0
 pyparsing==2.2.0
